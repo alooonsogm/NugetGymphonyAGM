@@ -1,7 +1,7 @@
 ﻿using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace Gymphony.Models
+namespace NugetGymphonyAGM.Models
 {
     [Table("Afiliaciones")]
     public class Afiliaciones

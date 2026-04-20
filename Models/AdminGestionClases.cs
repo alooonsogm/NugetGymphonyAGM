@@ -1,4 +1,4 @@
-﻿namespace Gymphony.Models
+﻿namespace NugetGymphonyAGM.Models
 {
     public class AdminGestionClases
     {
