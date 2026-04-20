@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Title>NuGet de Gymphony</Title>
+    <Authors>$(AssemblyName), gymphony, alonso, agm</Authors>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <Description>NuGet sobre los models de Gymphony.</Description>
+    <PackageIcon>LogoGymphony.png</PackageIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="LogoGymphony.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+</Project>
